@@ -127,7 +127,7 @@ function Home() {
 
                         <div className="col-lg-6">
                             <div className="about-image-wrapper about-image-3 border-10">
-                                <img src="/public/images/about-image-4.jpg" className="img-fluid wow fadeInUp" alt="about-image-4" data-wow-duration="1.7s" />
+                                <img src="./images/about-image-4.jpg" className="img-fluid wow fadeInUp" alt="about-image-4" data-wow-duration="1.7s" />
                             </div>
                         </div>
                     </div>
