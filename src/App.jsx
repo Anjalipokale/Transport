@@ -1,9 +1,10 @@
 import { Routes, Route } from "react-router-dom";
 
 import Home from "./pages/Home";
-import About from "./pages/about";
-import Services from "./pages/services"
+import About from "./pages/About.jsx";
+import Services from "./pages/Services.jsx";
 import Contact from "./pages/Contact";
+
 function App() {
     return (
         <>
