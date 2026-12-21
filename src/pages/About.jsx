@@ -53,7 +53,7 @@ function About() {
                         data-wow-duration="1.3s"
                     >
                         <img
-                            src="./public/images/support-image-2.jpg"
+                            src="./images/support-image-2.jpg"
                             className="img-fluid"
                             alt="support-image-2"
                         />
